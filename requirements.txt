@@ -1,0 +1,6 @@
+# Windows 通用 GPU 硬件加速（DirectML：兼容 NVIDIA / AMD / Intel 显卡，无需安装 CUDA/cuDNN）
+# 推荐使用 Python 3.10 - 3.12（64 位）以获得稳定的预编译 wheel 支持
+onnxruntime-directml>=1.18.0
+rapidocr-onnxruntime>=1.4.0
+opencv-python>=4.8.0
+numpy>=1.24.0

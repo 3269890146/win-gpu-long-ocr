@@ -1,0 +1,26 @@
+# Python 运行时与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.tmp/
+.pytest_cache/
+
+# 运行产物与本地临时切片
+output/
+slices/
+*.log
+
+# 工作区内部协作文档（严禁推送至公开仓库）
+交接文档.md
+handoffs/
+HANDOFF.md
+
+# 操作系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

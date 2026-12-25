@@ -1,0 +1,21 @@
+{
+  "name": "win-gpu-long-ocr",
+  "displayName": "Win GPU Long OCR",
+  "version": "1.0.0",
+  "description": "Windows 本地离线 GPU（DirectML）长图/截图极速转文字插件：自动无损重叠切片、双向数值/否定词防冲突去重，支持命令行、拖拽与剪贴板一键识字。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "3269890146",
+    "url": "https://github.com/3269890146"
+  },
+  "homepage": "https://github.com/3269890146/win-gpu-long-ocr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3269890146/win-gpu-long-ocr"
+  },
+  "suggestedPrompts": [
+    "用本地 GPU OCR 快速识别这张长截图里的全部文字",
+    "识别剪贴板里的长图并保存为纯文本，同时标出切片接缝低置信度位置",
+    "开启单多选图标识别模式，把这张试卷长图转成结构化文本"
+  ]
+}
